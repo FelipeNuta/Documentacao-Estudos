@@ -29,6 +29,10 @@
 - [Criando Uma API Usando Node.js](#criando-uma-api-usando-nodejs)
   - [1. NPM init -y](#1-npm-init--y)
   - [2. NPM install express](#2-npm-install-express---save)
+- [Diretriz](#diretriz)
+  - [Protocolo HTTP](#protocolo-http)
+  - [Verbo HTTP GET](#verbo-http-get)
+  - [Entendendo o "res"](#entendendo-o-res)
 
 <div style="page-break-after: always;"></div>
 
@@ -282,3 +286,9 @@ npm install express
 
 ## Protocolo HTTP
 ![Protocolo HTTP](img/protocolo-http.png)
+
+## Verbo HTTP Get
+![Verbo HTTP Get](img/verbos-http-api-hello-world.png)
+
+## Entendendo o "res"
+![Entendo o res](img/verbo-get-js.png)

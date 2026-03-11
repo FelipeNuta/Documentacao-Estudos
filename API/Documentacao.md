@@ -33,6 +33,11 @@
   - [Protocolo HTTP](#protocolo-http)
   - [Verbo HTTP GET](#verbo-http-get)
   - [Entendendo o "res"](#entendendo-o-res)
+  - [Propriedade Query](#propriedade-query)
+  - [Estrutura Da Propriedade Query](#estrutura-da-propriedade-query)
+  - [Testando os Parametros Via Postman](#testando-os-parametros-via-postman)
+  - [Response Mais De Uma Chave](#response-mais-de-uma-chave)
+  - [Retornando Um Erro no Res (Tratamento De Erro)](#retornando-um-erro-no-res-tratamento-de-erro)
 
 <div style="page-break-after: always;"></div>
 
@@ -292,3 +297,23 @@ npm install express
 
 ## Entendendo o "res"
 ![Entendo o res](img/verbo-get-js.png)
+
+## Propriedade Query
+
+**Query** vai conter todos os parâmetros enviados pelo **front-end** e eles estarão no formato **JSON**
+
+![Propriedade Query](img/propriedade_query.png)
+
+## Estrutura Da Propriedade Query
+![Estrutura Da Propriedade Query](img/estrutura-query.png)
+
+É desse modo que podemos receber **parâmetros** através do **express**.
+
+## Testando os Parametros Via Postman
+![Testando os Parametros Via Postman](img/testando-parametros-via-postman.png)
+
+## Response Mais De Uma Chave
+![Response Mais De Uma Chave](img/response-mais-de-uma-chave.png)
+
+## Retornando Um Erro no Res (Tratamento De Erro)
+![Retornando Um Erro no Res (Tratamento De Erro)](img/retornando-erro-no-response.png)

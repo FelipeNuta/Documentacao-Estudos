@@ -1411,3 +1411,4 @@ Aplicação em camada no JavaScript é basicamente parar de jogar tudo no mesmo 
 -   Nomear variáveis de forma clara\
 -   Separar responsabilidades\
 -   Manter código legível
+

@@ -1,35 +1,35 @@
 
-# 📘 Documentação JavaScript
+# 📘 Documentação Sobre API
 
 <br>
 ------------------------------------------------------------------------
 
 # 📑 Índice
-- [Introdução API RestFul](#api-restful-padrão)
-- [URL Para API RestFul](#api-restful-disponibilizando-url-endpoint)  
-- [EndPoint](#2-tipos-de-sintaxe-api)
+- [1. Introdução API RestFul](#1-api-restful-padrão)
+- [2. URL Para API RestFul](#2-api-restful-disponibilizando-url-endpoint)  
+- [3. EndPoint](#3-tipos-de-sintaxe-api)
     - [EndPoint Função](#sintaxe-api-endpoint-função)
         - [Parametro Sintaxe](#como-passar-um-parametro-na-api)
         - [Mais De Um Parametros](#como-passar-mais-de-um-parametro)
     - [EndPoint Manipulação De Dados](#tipos-de-manipulação-de-dados)
         - [Sintaxe EndPoint Manipulação De Dados](#sintaxe-api-endpoint-manipulação-de-dados)
-- [HTTP Methods](#verbos-http-http-methods)
+- [4. HTTP Methods](#4-verbos-http-http-methods)
     - [GET](#get)
     - [POST](#post)
     - [PUT](#put)
     - [PATCH](#patch)
     - [DELETE](#delete)
-- [Json](#sintaxe-json)
-- [Códigos De Status](#códigos-de-status)
+- [5. Json](#5-sintaxe-json)
+- [6. Códigos De Status](#6-códigos-de-status)
     - [Retorno 100 a 199](#retorno-100-a-199)
     - [Retorno 200 a 299](#retorno-200-a-299)
     - [Retorno 300 a 399](#retorno-300-a-399)
     - [Retorno 400 a 499](#retorno-400-a-499)
     - [Retorno 500 a 599](#retorno-500-a-599)
-- [Criando Uma API Usando Node.js](#criando-uma-api-usando-nodejs)
+- [7. Criando Uma API Usando Node.js](#7-criando-uma-api-usando-nodejs)
   - [1. NPM init -y](#1-npm-init--y)
   - [2. NPM install express](#2-npm-install-express---save)
-- [Diretriz](#diretriz)
+- [8. Diretriz](#8-diretriz)
   - [Protocolo HTTP](#protocolo-http)
   - [Verbo HTTP GET](#verbo-http-get)
   - [Entendendo o "res"](#entendendo-o-res)
@@ -37,20 +37,40 @@
   - [Estrutura Da Propriedade Query](#estrutura-da-propriedade-query)
   - [Testando os Parametros Via Postman](#testando-os-parametros-via-postman)
   - [Response Mais De Uma Chave](#response-mais-de-uma-chave)
-  - [Retornando Um Erro no Res (Tratamento De Erro)](#retornando-um-erro-no-res-tratamento-de-erro)
+- [9. Retornando Um Erro no Res (Tratamento De Erro)](#9-retornando-um-erro-no-res-tratamento-de-erro)
+- [10. Rota](#10-rota)
+
+<div style="page-break-after: always;"></div>
+
+-   [11. Acessando Banco de Dados](#11-acessando-banco-de-dados)
+    - [Biblioteca Banco](#instalando-a-biblioteca-para-acessar-o-banco)
+    - [Formas de acessar o banco](#formas-de-acessar-o-banco)
+      - [createConnection](#create-connection)
+        - [Exemplo createConnection](#exemplo-create-connection)
+        - [Consumo do banco com createConnection](#consumo-do-banco-createconnection)
+      - [createPool](#create-pool)
+        - [Exemplo createPool](#exemplo-create-pool)
+        - [Caracteristica do createPool](#caracteristica-do-createpool)
+        - [Consumo do banco com createPool](#consumo-do-banco-createpool)
+    - [Estrutura de Conexão](#estrutura-de-conexão)
+      - [Importando MySql2](#importando-mysql2)
+      - [Metodo createPool](#metodo-createpool)
+      - [Exportando Conexao](#exportando-conexao)
+      - [Async e Await](#async-e-await)
+      - [getConnection](#getconnection)
 
 <div style="page-break-after: always;"></div>
 
 
-# API RestFul Padrão
+# 1. API RestFul Padrão
 ![API RestFul Padrão](img/apirestful.png)
 
-# API RestFul Disponibilizando URL (EndPoint)
+# 2. API RestFul Disponibilizando URL (EndPoint)
 ![API RestFul Disponibilizando URL](img/url_api.png)
 
 ---
 
-# 2 Tipos De Sintaxe API
+# 3. Tipos De Sintaxe API
 ![Tipos De Sintaxe API](img/tipos_sintaxe_api.png)
 
 # Sintaxe API EndPoint Função
@@ -76,7 +96,7 @@
 
 ---
 
-#   Verbos HTTP (HTTP Methods)
+#  4. Verbos HTTP (HTTP Methods)
 ![Verbos HTTP](img/verbo_http.png)
 
 # GET
@@ -158,12 +178,12 @@ PATCH /usuarios/1
 
 ---
 
-# Sintaxe Json
+# 5. Sintaxe Json
 ![Sintaxe Json](img/sintaxe_json2.png)
 
 ---
 
-# Códigos De Status
+# 6. Códigos De Status
 ![Codigos Status](img/codigo_status.png)
 
 # Retorno 100 a 199
@@ -183,7 +203,7 @@ PATCH /usuarios/1
 
 ---
 
-# Criando Uma API Usando Node.js
+# 7. Criando Uma API Usando Node.js
 
 ## 1. npm init -y
 Esse comando inicializa um projeto Node.js automaticamente.<br>
@@ -286,7 +306,7 @@ npm install express
 
 ---
 
-# Diretriz
+# 8. Diretriz
 ![Diretriz](img/diretris.png)
 
 ## Protocolo HTTP
@@ -295,7 +315,7 @@ npm install express
 ## Verbo HTTP Get
 ![Verbo HTTP Get](img/verbos-http-api-hello-world.png)
 
-## Entendendo o "res"
+## Entendendo o res
 ![Entendo o res](img/verbo-get-js.png)
 
 ## Propriedade Query
@@ -315,5 +335,111 @@ npm install express
 ## Response Mais De Uma Chave
 ![Response Mais De Uma Chave](img/response-mais-de-uma-chave.png)
 
-## Retornando Um Erro no Res (Tratamento De Erro)
+# 9. Retornando Um Erro no Res (Tratamento De Erro)
 ![Retornando Um Erro no Res (Tratamento De Erro)](img/retornando-erro-no-response.png)
+
+# 10. Rota
+![Rota](img/rota.png)
+
+<div style="page-break-after: always;"></div>
+
+# 11. Acessando Banco de dados
+
+![Acessando banco de dados](img/acessando_banco.png)
+
+## Instalando a Biblioteca para acessar o Banco
+
+![Instalando a Biblioteca para acessar o Banco](img/biblioteca_banco.png)
+
+## Formas de acessar o banco
+
+![Formas de acessar o banco](img/formas_acessar_banco.png)
+
+## Create Connection
+
+![Create Connection](img/create_connection.png)
+
+<div style="page-break-after: always;"></div>
+
+## Consumo do Banco createConnection
+
+![Consumo do Banco createConnection](img/consumo_banco_create_connection.png)
+
+#### Exemplo Create Connection
+
+```javascript
+let conn;
+
+conn = await mysql.createConnection ({
+  host: 'localhost',
+  user: 'felipe',
+  password: 'novasenha',
+  database: 'libertadoresdb'
+});
+
+const conexao = await conn.connect();
+```
+
+## Create Pool
+
+![Create Pool](img/create_pool.png)
+
+## Caracteristica do createPool
+
+![Caracteristica do createPool](img/funcionamento_create_pool.png)
+
+## Consumo do Banco createPool
+
+![Consumo do Banco createPool](img/consumo_banco_create_pool.png)
+
+#### Exemplo Create Pool
+
+```javascript
+let pool;
+
+pool = mysql.createPool ({
+  host: 'localhost',
+  user: 'felipe',
+  password: 'novasenha',
+  database: 'libertadoresdb'
+});
+
+const conexao = await pool.getConnection();
+
+/*---------------------------------*/
+
+import mysql from 'mysql2/promise';
+
+const pool = mysql.createPool({
+    host     : 'localhost',
+    user     : 'novousuario',
+    password : 'novasenha',
+    database : 'libertadoresdb'
+});
+
+export default pool;
+```
+
+# Estrutura de Conexão
+
+![Estrutura de Conexão](img/arquivo_conexao.png)
+
+## Importando MySql2
+
+![Importando MySql2](img/importando_mysql2.png)
+
+## Metodo createPool
+
+![Metodo createPool](img/metodo_create_pool.png)
+
+## Exportando Conexao
+
+![Exportando Conexao](img/exportando_conexao.png)
+
+## Async e Await
+
+![Async e Await](img/asyn_await.png)
+
+## getConnection
+
+![getConnection](img/getconnection.png)

@@ -14,7 +14,7 @@
     - [EndPoint Manipulação De Dados](#tipos-de-manipulação-de-dados)
         - [Sintaxe EndPoint Manipulação De Dados](#sintaxe-api-endpoint-manipulação-de-dados)
 - [4. HTTP Methods](#4-verbos-http-http-methods)
-    - [GET](#get)
+    - [GET](#get) 
     - [POST](#post)
     - [PUT](#put)
     - [PATCH](#patch)
